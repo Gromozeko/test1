@@ -1,6 +1,6 @@
 test2 done
 
-$ find /home -name "*.png"
+$ 
 find: `/home/babuta/.ssh': Permission denied
 /home/vagrant/Moodle2.png
 /home/vagrant/moodle.png
