@@ -1,3 +1,7 @@
 asdadasdadsadsasdadsadsw2
-wdwdw2232efg3433g34fwwf333
-sdsdsds22232dds
+
+
+find: `/home/tisha/testfiles': Permission denied
+find: `/home/tisha/data': Permission denied
+/home/tisha/water.png
+find: `/home/tisha/.cache': Permission denied
